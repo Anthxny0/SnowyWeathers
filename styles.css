@@ -1,6 +1,6 @@
 body{background-color:#A3C0D4;}
 
-h1{background-color: #1F5C51;
+h1{background-color: #023020;
 	margin-left: 100px;
 	margin-right: 100px;
 	text-align: center;
@@ -8,10 +8,10 @@ h1{background-color: #1F5C51;
 	font-size: 45px;
 	padding-bottom: 15px;
 	padding-top: 15px;
-	color: #858585;
+	color: #FFFFFF;
 	border-style: dotted;
 	border-width: 10px;
-	border-color: #FBDBFF;}
+	border-color: #597085;}
 
 p{
 	color: #C211BA;
@@ -35,7 +35,7 @@ ul{
 	list-style-type: none;
 	margin: 0;
 	padding: 0;
-	background-color:#BED474;
+	background-color: #E0FBFF;
 	display: flex;
 	border: 2px dotted; #FFFFFF;
 }
